@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Destiny Insights - Celestial Architect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(22, 29, 61, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(145, 144, 151, 0.1);
+        }
+        .aura-glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: -1;
+            opacity: 0.15;
+        }
+        body {
+            background-color: #0B1026;
+            color: #e3e2e2;
+            overflow-x: hidden;
+            font-family: 'Google Sans Flex', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#478787",
+                      "background": "#121414",
+                      "on-primary-container": "#777c97",
+                      "tertiary-container": "#001515",
+                      "primary": "#c1c5e3",
+                      "on-tertiary": "#003737",
+                      "surface-container-low": "#1a1c1c",
+                      "on-background": "#e3e2e2",
+                      "surface-container": "#1e2020",
+                      "on-primary": "#2a2f47",
+                      "on-surface": "#e3e2e2",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#41455e",
+                      "surface": "#121414",
+                      "secondary": "#e9c349",
+                      "outline": "#919097",
+                      "inverse-primary": "#585d77",
+                      "error-container": "#93000a",
+                      "tertiary-fixed-dim": "#91d2d1",
+                      "inverse-surface": "#e3e2e2",
+                      "on-surface-variant": "#c7c5ce",
+                      "on-secondary-container": "#342800",
+                      "tertiary-fixed": "#adeeee",
+                      "primary-fixed-dim": "#c1c5e3",
+                      "surface-tint": "#c1c5e3",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-container-high": "#292a2a",
+                      "surface-variant": "#333535",
+                      "on-error": "#690005",
+                      "primary-fixed": "#dde1ff",
+                      "on-primary-fixed": "#151a31",
+                      "secondary-fixed": "#ffe088",
+                      "inverse-on-surface": "#2f3131",
+                      "surface-dim": "#121414",
+                      "tertiary": "#91d2d1",
+                      "surface-bright": "#38393a",
+                      "secondary-container": "#af8d11",
+                      "error": "#ffb4ab",
+                      "primary-container": "#0b1026",
+                      "outline-variant": "#46464d",
+                      "surface-container-lowest": "#0d0e0f",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-tertiary-fixed": "#002020",
+                      "on-secondary": "#3c2f00",
+                      "surface-container-highest": "#333535",
+                      "on-tertiary-fixed-variant": "#004f50"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-lg": "48px",
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "gutter": "24px",
+                      "stack-sm": "12px",
+                      "base": "8px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Google Sans Flex"],
+                      "body-md": ["Google Sans Flex"],
+                      "headline-lg": ["Google Sans Flex"],
+                      "headline-lg-mobile": ["Google Sans Flex"],
+                      "label-sm": ["Google Sans Flex"],
+                      "display-lg": ["Google Sans Flex"],
+                      "title-md": ["Google Sans Flex"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                      "title-md": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-secondary dark:text-secondary font-medium">CELESTIAL ARCHITECT</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline/20">
+<img alt="User Profile" data-alt="A professional and sleek portrait of a young man with a serene expression, set against a dark, minimalist background with soft cinematic lighting. The image has a high-end, editorial feel with deep shadows and subtle warm highlights that complement the celestial architect brand's sophisticated and authoritative aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv76_X7DvPXk--6aCtN6i2yzQ9BS1fa2UrkdP6CSUi_CxzvrJ5CouDSbarcCcksFMKjeJBcRNYD0I3chU12Ab-hAs9hV-_1OKOdYvN1dQodHFxHcXONRwSEZc6CoFCKjF-jYs0pfF476cTjqIPvKWZ3dOPFngoBWr3UzrfWR5eHO06ciP6B8MjKFTF-PitT2fJELnz-UgQYeN4MH0hP6Qye6J_zBiUe-PEK5jgZWJh6ChrY_0E_PDByCcB-8T1KRvBAllRgH7ZMHuf"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative min-h-screen">
+<!-- Decorative Background Auras -->
+<div class="aura-glow w-[300px] h-[300px] bg-secondary top-20 -left-20"></div>
+<div class="aura-glow w-[400px] h-[400px] bg-tertiary bottom-40 -right-40"></div>
+<!-- Page Header -->
+<section class="mb-stack-lg text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2 font-medium">Destiny Insights</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Explore the different facets of your life's path.</p>
+</section>
+<!-- Insights Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Personality Card -->
+<div class="glass-card p-6 rounded-xl group hover:border-secondary/30 transition-all duration-500 cursor-pointer flex flex-col h-full">
+<div class="mb-stack-md flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-widest font-medium">PILLAR I</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-stack-sm font-medium">The Architect's Soul</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                    Your core essence is defined by structured wisdom and an innate ability to see the hidden patterns of reality. You possess the mental fortitude to build lasting legacies.
+                </p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-medium">View Profile</span>
+<span class="material-symbols-outlined text-secondary group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Career & Wealth Card -->
+<div class="glass-card p-6 rounded-xl group hover:border-tertiary/30 transition-all duration-500 cursor-pointer flex flex-col h-full lg:translate-y-8">
+<div class="mb-stack-md flex justify-between items-start">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-icon="architecture">architecture</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-widest font-medium">PILLAR II</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-stack-sm font-medium">A Path of Steady Growth</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                    Prosperity flows through deliberate action and strategic patience. Your chart indicates a steady accumulation of influence and resources through mid-life.
+                </p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest font-medium">Market Cycles</span>
+<span class="material-symbols-outlined text-tertiary group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Love & Harmony Card -->
+<div class="glass-card p-6 rounded-xl group hover:border-primary/30 transition-all duration-500 cursor-pointer flex flex-col h-full">
+<div class="mb-stack-md flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="temp_preferences_custom">temp_preferences_custom</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-widest font-medium">PILLAR III</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-stack-sm font-medium">Seeking Balance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                    Harmony is found when the cold logic of the Architect meets the warmth of communal empathy. Your relationships thrive when communication is precise and soulful.
+                </p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-medium">Connection Map</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Health & Vitality Card -->
+<div class="glass-card p-6 rounded-xl group hover:border-error/30 transition-all duration-500 cursor-pointer flex flex-col h-full lg:translate-y-8">
+<div class="mb-stack-md flex justify-between items-start">
+<span class="material-symbols-outlined text-error text-4xl" data-icon="spa">spa</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-widest font-medium">PILLAR IV</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-stack-sm font-medium">Nurturing Your Roots</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                    Your vitality is intrinsically linked to the grounding of your environment. Focus on breath-work and alignment to maintain your high-frequency energy levels.
+                </p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-error uppercase tracking-widest font-medium">Wellness Rituals</span>
+<span class="material-symbols-outlined text-error group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Visual Anchor: Large Decorative Blueprint -->
+<section class="mt-24 relative rounded-xl overflow-hidden glass-card border-none">
+<div class="grid grid-cols-1 md:grid-cols-2">
+<div class="p-8 md:p-12 flex flex-col justify-center">
+<h3 class="font-headline-lg text-headline-lg text-secondary mb-4 font-medium">Elemental Synthesis</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Your chart reveals a dominant "Wood" element this season. This indicates a period of rapid expansion, creative breakthrough, and the strengthening of foundations.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-secondary text-on-secondary-container px-6 py-3 font-label-sm text-label-sm uppercase tracking-widest hover:shadow-[0_0_20px_rgba(233,195,73,0.3)] transition-all active:scale-95 font-medium">
+                            Download Blueprint
+                        </button>
+</div>
+</div>
+<div class="relative h-64 md:h-auto min-h-[300px]">
+<img alt="Celestial Geometry" class="absolute inset-0 w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-700" data-alt="An abstract digital rendering of intricate celestial mechanics and golden geometric patterns floating in a deep space navy void. The artwork uses fine hairline strokes reminiscent of ancient astronomical charts and architectural blueprints. Soft golden light emanates from the center, creating a sense of profound clarity and divine order. The style is minimalist, sophisticated, and evokes a feeling of high-end intellectual mystery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtkFUci9NQI9otOoU2-LG1KHZRTIqLNo-amNp6MoN4_SBQjvwfBWPQRJECWBUF4mP_eqPa4uyF0eNA24VmwUhqhUChZeiLBNqGUNvPH60XcFQeUDTtyG95ZiNuGlBR9sYppsy0x902vWeLV4YyYm4ypH4OrzSQDh-fxO-baeWONGp0K00-xuEv6r9fu708iItDWBJRL1GgUdxonJL7BXqQ41Sqt1qdYd5n03Hr3bxFQJ0l1T8cguWSUj-w0RzrveLIhhrkUmjSGiv8"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#161D3D] via-transparent to-transparent"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-6 pt-2 bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-md border-t border-outline-variant/10 rounded-t-full">
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span class="font-label-sm text-label-sm font-medium">Chart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary font-bold scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-label-sm text-label-sm font-bold">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-sm text-label-sm font-medium">Settings</span>
+</a>
+</nav>
+<script>
+        // Subtle Mouse Interaction for Glass Cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Simple entering animation logic
+        window.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.glass-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)';
+                    card.style.opacity = '1';
+                    card.style.transform = index % 2 === 1 && window.innerWidth > 1024 ? 'translateY(32px)' : 'translateY(0)';
+                }, 100 * index);
+            });
+        });
+    </script>
+</body></html>

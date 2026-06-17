@@ -1,0 +1,306 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Saju: Your Cosmic Blueprint</title>
+<!-- Optimization: Preload video background -->
+<link as="video" href="https://github.com/user-attachments/assets/5d310022-a073-46f3-a477-f0d8e8bfe6d4" rel="preload" type="video/mp4">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Geist:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Custom Font: Google Sans Flex -->
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..1000&amp;display=swap" rel="stylesheet">
+<!-- Shared Design System Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-container": "#478787",
+                "background": "#121414",
+                "on-primary-container": "#777c97",
+                "tertiary-container": "#001515",
+                "primary": "#c1c5e3",
+                "on-tertiary": "#003737",
+                "surface-container-low": "#1a1c1c",
+                "on-background": "#e3e2e2",
+                "surface-container": "#1e2020",
+                "on-primary": "#2a2f47",
+                "on-surface": "#e3e2e2",
+                "on-error-container": "#ffdad6",
+                "on-primary-fixed-variant": "#41455e",
+                "surface": "#121414",
+                "secondary": "#e9c349",
+                "outline": "#919097",
+                "inverse-primary": "#585d77",
+                "error-container": "#93000a",
+                "tertiary-fixed-dim": "#91d2d1",
+                "inverse-surface": "#e3e2e2",
+                "on-surface-variant": "#c7c5ce",
+                "on-secondary-container": "#342800",
+                "tertiary-fixed": "#adeeee",
+                "primary-fixed-dim": "#c1c5e3",
+                "surface-tint": "#c1c5e3",
+                "secondary-fixed-dim": "#e9c349",
+                "surface-container-high": "#292a2a",
+                "surface-variant": "#333535",
+                "on-error": "#690005",
+                "primary-fixed": "#dde1ff",
+                "on-primary-fixed": "#151a31",
+                "secondary-fixed": "#ffe088",
+                "inverse-on-surface": "#2f3131",
+                "surface-dim": "#121414",
+                "tertiary": "#91d2d1",
+                "surface-bright": "#38393a",
+                "secondary-container": "#af8d11",
+                "error": "#ffb4ab",
+                "primary-container": "#0b1026",
+                "outline-variant": "#46464d",
+                "surface-container-lowest": "#0d0e0f",
+                "on-secondary-fixed": "#241a00",
+                "on-secondary-fixed-variant": "#574500",
+                "on-tertiary-fixed": "#002020",
+                "on-secondary": "#3c2f00",
+                "surface-container-highest": "#333535",
+                "on-tertiary-fixed-variant": "#004f50"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "stack-lg": "48px",
+                "margin-desktop": "64px",
+                "stack-md": "24px",
+                "gutter": "24px",
+                "stack-sm": "12px",
+                "base": "8px",
+                "container-max": "1200px",
+                "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                "body-lg": ["Google Sans Flex", "sans-serif"],
+                "body-md": ["Google Sans Flex", "sans-serif"],
+                "headline-lg": ["Google Sans Flex", "sans-serif"],
+                "headline-lg-mobile": ["Google Sans Flex", "sans-serif"],
+                "label-sm": ["Google Sans Flex", "sans-serif"],
+                "display-lg": ["Google Sans Flex", "sans-serif"],
+                "title-md": ["Google Sans Flex", "sans-serif"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                "title-md": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        body {
+            background-color: #121414;
+            color: #e3e2e2;
+            overflow-x: hidden;
+            font-family: 'Google Sans Flex', sans-serif;
+        }
+
+        .celestial-glow {
+            background: radial-gradient(circle at center, rgba(233, 195, 73, 0.08) 0%, rgba(11, 16, 38, 0) 70%);
+        }
+
+        .star-field {
+            background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px);
+            background-size: 80px 80px;
+        }
+
+        @keyframes drift {
+            from { transform: translateY(0); }
+            to { transform: translateY(-20px); }
+        }
+
+        .animate-drift {
+            animation: drift 10s infinite alternate ease-in-out;
+        }
+
+        /* Liquid Glass Strong Button Effect */
+        .btn-liquid-glass-strong {
+            position: relative;
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(50px);
+            -webkit-backdrop-filter: blur(50px);
+            mix-blend-mode: luminosity;
+            box-shadow: 
+                0 8px 32px 0 rgba(0, 0, 0, 0.37),
+                inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+        }
+
+        .btn-liquid-glass-strong:active {
+            transform: scale(0.98);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Continuous ultra-slow loop video enhancement */
+        .video-container video {
+            animation: slow-fade-in 3s ease-out;
+        }
+
+        @keyframes slow-fade-in {
+            from { opacity: 0; }
+            to { opacity: 0.6; }
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/10">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-primary active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-secondary dark:text-secondary uppercase">CELESTIAL ARCHITECT</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="hidden md:flex gap-6">
+<a class="text-secondary font-bold font-label-sm text-label-sm hover:text-secondary transition-colors duration-300" href="#">Home</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-300" href="#">Chart</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-secondary transition-colors duration-300" href="#">Insights</a>
+</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/30">
+<img alt="User profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALGNibJXtI5FQDaooA3QJ0Ac9ZBgHLf83FIYa-kEPDcL5auWG-i7NTzPUBHOrygphQuqprqrKqfltKSw4jQKwRyg1ID3aOd9stBsgWRnFUcox-zdonWX6Bm1RWM-4MAz39mjydm714cZ_wHPTDi0t-ipZ0KJHHT3sHuZAPfMap23GHT8H7ohCa1rUvwql-P50deNaLRIJnig9SItyKBvEsh2nr8GQ7a0DwHNUmF2mz3l0M0xs_vj1GdU9VSSKk9SxiXAvmG1K1fnNl">
+</div>
+</div>
+</nav>
+<main class="relative min-h-screen">
+<!-- Hero Section: Cinematic Composition -->
+<section class="relative min-h-screen w-full flex flex-col items-center justify-center text-center px-margin-mobile overflow-hidden">
+<!-- Atmospheric Background -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none video-container">
+<video autoplay="" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-screen" id="hero-video" loop="" muted="" playsinline="" style="left: 50%; top: 50%; transform: translate(-50%, -50%); min-width: 100%; min-height: 100%; width: auto; height: auto;">
+<source src="https://github.com/user-attachments/assets/5d310022-a073-46f3-a477-f0d8e8bfe6d4" type="video/mp4">
+</video>
+<!-- Deep Black Depth Overlay -->
+<div class="absolute inset-0 bg-black/5 z-0"></div>
+<!-- Stars and Glow -->
+<div class="absolute inset-0 star-field opacity-10 animate-drift"></div>
+<div class="absolute -top-1/4 -left-1/4 w-[150%] h-[150%] celestial-glow blur-3xl" style="transform: translate(5.35897px, 4.42637px);"></div>
+</div>
+<!-- Cinematic Foreground Content Stack -->
+<div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center gap-stack-md text-center">
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-[15ch] mx-auto leading-tight md:text-6xl lg:text-7xl font-medium tracking-tight">
+                    Discover Your <span class="text-secondary italic">Cosmic Blueprint</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant/90 max-w-[45ch] leading-relaxed mx-auto">
+                    Unveil the secrets of your destiny through the ancient wisdom of Korean Saju. A precise mathematical alignment of your birth's cosmic resonance.
+                </p>
+<div class="mt-12">
+<!-- Liquid Glass-strong CTA Button -->
+<button class="btn-liquid-glass-strong px-12 py-5 rounded-full text-white font-title-md text-title-md tracking-wide">
+                        Begin Your Journey
+                    </button>
+</div>
+</div>
+</section>
+<!-- Highlights Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Pillars of Destiny Card -->
+<div class="group relative p-1 rounded-2xl overflow-hidden bg-gradient-to-br from-outline-variant/20 to-transparent">
+<div class="relative h-full bg-surface-container p-8 rounded-[14px] flex flex-col gap-4 border border-outline-variant/5">
+<div class="text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="architecture">architecture</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">Pillars of Destiny</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Your life is structured by four fundamental pillars: Year, Month, Day, and Hour of birth. Each holds a unique energetic signature determining your character and path.</p>
+<div class="mt-auto pt-4 flex gap-2 overflow-x-auto no-scrollbar">
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm border border-outline-variant/20">YEAR</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm border border-outline-variant/20">MONTH</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm border border-outline-variant/20">DAY</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm border border-outline-variant/20">HOUR</span>
+</div>
+</div>
+</div>
+<!-- Five Elements Card -->
+<div class="group relative p-1 rounded-2xl overflow-hidden bg-gradient-to-br from-outline-variant/20 to-transparent">
+<div class="relative h-full bg-surface-container p-8 rounded-[14px] flex flex-col gap-4 border border-outline-variant/5">
+<div class="text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">The Five Elements</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Wood, Fire, Earth, Metal, and Water. The balance of these forces dictates your luck cycles and health. Discover which element rules your chart.</p>
+<div class="flex gap-4 mt-auto">
+<div class="w-8 h-8 rounded-full bg-on-tertiary-container/20 border border-on-tertiary-container flex items-center justify-center text-[10px] font-bold">W</div>
+<div class="w-8 h-8 rounded-full bg-error-container/20 border border-error-container flex items-center justify-center text-[10px] font-bold">F</div>
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 border border-secondary-container flex items-center justify-center text-[10px] font-bold">E</div>
+<div class="w-8 h-8 rounded-full bg-outline/20 border border-outline flex items-center justify-center text-[10px] font-bold">M</div>
+<div class="w-8 h-8 rounded-full bg-primary-container/20 border border-primary-container flex items-center justify-center text-[10px] font-bold">H2O</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile py-24 text-center">
+<div class="inline-block mb-stack-sm">
+<span class="material-symbols-outlined text-secondary/40 text-6xl">format_quote</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-on-surface max-w-3xl mx-auto italic font-medium">
+                "Fate is the map, but you are the architect. Saju doesn't predict the inevitable; it reveals the possible."
+            </p>
+<p class="mt-8 font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase">Celestial Wisdom • Book of Changes</p>
+</section>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-6 pt-2 bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-md border-t border-outline-variant/10 rounded-t-full">
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary font-bold scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">architecture</span>
+<span class="font-label-sm text-label-sm">Chart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-sm text-label-sm">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+<!-- Visual Scripting -->
+<script>
+        // Move atmospheric glow with mouse
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.celestial-glow');
+            if (glow) {
+                const x = (e.clientX / window.innerWidth) * 100;
+                const y = (e.clientY / window.innerHeight) * 100;
+                glow.style.transform = `translate(${x/10}px, ${y/10}px)`;
+            }
+        });
+
+        // Set ultra-slow motion for video
+        window.addEventListener('load', () => {
+            const video = document.getElementById('hero-video');
+            if (video) {
+                video.playbackRate = 0.5; // Half speed for cinematic ultra-slow motion
+            }
+        });
+    </script>
+
+
+</body></html>

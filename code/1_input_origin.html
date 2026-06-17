@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saju: Your Cosmic Blueprint - Enter Your Origin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #121414;
+            color: #e3e2e2;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            font-family: 'Google Sans Flex', sans-serif;
+        }
+        .celestial-bg {
+            background: radial-gradient(circle at 50% 50%, #161D3D 0%, #121414 100%);
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+        }
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: twinkle var(--duration) ease-in-out infinite;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.2); }
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: rgba(22, 29, 61, 0.4);
+            border: 1px solid rgba(145, 144, 151, 0.1);
+        }
+        .input-focus-glow:focus {
+            border-color: #91d2d1;
+            box-shadow: 0 0 15px rgba(145, 210, 209, 0.1);
+            outline: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#478787",
+                      "background": "#121414",
+                      "on-primary-container": "#777c97",
+                      "tertiary-container": "#001515",
+                      "primary": "#c1c5e3",
+                      "on-tertiary": "#003737",
+                      "surface-container-low": "#1a1c1c",
+                      "on-background": "#e3e2e2",
+                      "surface-container": "#1e2020",
+                      "on-primary": "#2a2f47",
+                      "on-surface": "#e3e2e2",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#41455e",
+                      "surface": "#121414",
+                      "secondary": "#e9c349",
+                      "outline": "#919097",
+                      "inverse-primary": "#585d77",
+                      "error-container": "#93000a",
+                      "tertiary-fixed-dim": "#91d2d1",
+                      "inverse-surface": "#e3e2e2",
+                      "on-surface-variant": "#c7c5ce",
+                      "on-secondary-container": "#342800",
+                      "tertiary-fixed": "#adeeee",
+                      "primary-fixed-dim": "#c1c5e3",
+                      "surface-tint": "#c1c5e3",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-container-high": "#292a2a",
+                      "surface-variant": "#333535",
+                      "on-error": "#690005",
+                      "primary-fixed": "#dde1ff",
+                      "on-primary-fixed": "#151a31",
+                      "secondary-fixed": "#ffe088",
+                      "inverse-on-surface": "#2f3131",
+                      "surface-dim": "#121414",
+                      "tertiary": "#91d2d1",
+                      "surface-bright": "#38393a",
+                      "secondary-container": "#af8d11",
+                      "error": "#ffb4ab",
+                      "primary-container": "#0b1026",
+                      "outline-variant": "#46464d",
+                      "surface-container-lowest": "#0d0e0f",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-tertiary-fixed": "#002020",
+                      "on-secondary": "#3c2f00",
+                      "surface-container-highest": "#333535",
+                      "on-tertiary-fixed-variant": "#004f50"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-lg": "48px",
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "gutter": "24px",
+                      "stack-sm": "12px",
+                      "base": "8px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Google Sans Flex"],
+                      "body-md": ["Google Sans Flex"],
+                      "headline-lg": ["Google Sans Flex"],
+                      "headline-lg-mobile": ["Google Sans Flex"],
+                      "label-sm": ["Google Sans Flex"],
+                      "display-lg": ["Google Sans Flex"],
+                      "title-md": ["Google Sans Flex"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "title-md": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="dark font-body-md text-on-surface">
+<!-- Background Stars Effect -->
+<div class="celestial-bg" id="star-field"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">menu</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-secondary dark:text-secondary font-bold">CELESTIAL ARCHITECT</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim/20 overflow-hidden border border-outline-variant/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">person</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-24 pb-32 px-margin-mobile flex flex-col items-center">
+<div class="w-full max-w-container-max flex flex-col md:flex-row gap-stack-lg">
+<!-- Left Side: Context/Visual -->
+<div class="w-full md:w-1/2 flex flex-col justify-center space-y-stack-md">
+<div class="space-y-stack-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-background md:text-display-lg md:font-display-lg leading-tight">Enter Your Origin</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant/80 max-w-md">Precise data ensures a more accurate celestial mapping. Your pillars are determined by the exact alignment of the universe at your arrival.</p>
+</div>
+<!-- Decorative Graphic -->
+<div class="hidden md:block relative h-64 w-64">
+<div class="absolute inset-0 border border-secondary/20 rounded-full animate-[spin_20s_linear_infinite]"></div>
+<div class="absolute inset-4 border border-tertiary/10 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-6xl opacity-40">auto_awesome</span>
+</div>
+</div>
+</div>
+<!-- Right Side: Form Container -->
+<div class="w-full md:w-1/2">
+<div class="glass-panel p-8 rounded-xl space-y-stack-md">
+<!-- Form Fields -->
+<form class="space-y-stack-md" onsubmit="return false;">
+<!-- Full Name -->
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface placeholder:text-on-surface-variant/30 focus:ring-0 input-focus-glow transition-all" placeholder="e.g. Julian Vane" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Date of Birth -->
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Date of Birth</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface focus:ring-0 input-focus-glow transition-all [color-scheme:dark]" type="date"/>
+</div>
+<!-- Gender Selection -->
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Gender</label>
+<div class="flex border border-outline-variant rounded-lg p-1 bg-surface-container-lowest/50 h-[50px]">
+<button class="flex-1 rounded font-label-sm text-label-sm transition-all bg-secondary text-on-secondary-container font-bold" onclick="toggleActive(this, 'gender')" type="button">MALE</button>
+<button class="flex-1 rounded font-label-sm text-label-sm transition-all text-on-surface-variant hover:text-on-surface font-bold" onclick="toggleActive(this, 'gender')" type="button">FEMALE</button>
+</div>
+</div>
+</div>
+<!-- Time of Birth -->
+<div class="space-y-base">
+<div class="flex justify-between items-center">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Time of Birth</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="rounded border-outline-variant bg-transparent text-secondary focus:ring-offset-background" id="time-unknown" type="checkbox"/>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">UNKNOWN</span>
+</label>
+</div>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface focus:ring-0 input-focus-glow transition-all [color-scheme:dark]" id="birth-time" type="time"/>
+</div>
+<!-- Place of Birth -->
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Place of Birth</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-0 top-1/2 -translate-y-1/2 text-on-surface-variant/60 text-xl">location_on</span>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant pl-8 py-3 text-body-lg font-body-lg text-on-surface placeholder:text-on-surface-variant/30 focus:ring-0 input-focus-glow transition-all" placeholder="Search City or Country" type="text"/>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="pt-stack-sm">
+<button class="w-full py-5 bg-secondary text-on-secondary-container font-label-sm text-label-sm uppercase tracking-widest hover:bg-secondary-fixed transition-all active:scale-95 flex items-center justify-center gap-3 font-bold">
+                                Calculate My Chart
+                                <span class="material-symbols-outlined text-xl">north_east</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-6 pt-2 bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-md border-t border-outline-variant/10 rounded-t-full md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary font-bold scale-110" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<span class="font-label-sm text-label-sm font-bold">Chart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-sm text-label-sm font-medium">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm font-medium">Settings</span>
+</a>
+</nav>
+<script>
+        // Generate Star Field
+        const field = document.getElementById('star-field');
+        const starCount = 80;
+        for (let i = 0; i < starCount; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            const size = Math.random() * 2 + 1 + 'px';
+            star.style.width = size;
+            star.style.height = size;
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.setProperty('--duration', (Math.random() * 3 + 2) + 's');
+            field.appendChild(star);
+        }
+
+        // Gender Toggle Logic
+        function toggleActive(btn, group) {
+            const buttons = btn.parentElement.querySelectorAll('button');
+            buttons.forEach(b => {
+                b.classList.remove('bg-secondary', 'text-on-secondary-container');
+                b.classList.add('text-on-surface-variant');
+            });
+            btn.classList.add('bg-secondary', 'text-on-secondary-container');
+            btn.classList.remove('text-on-surface-variant');
+        }
+
+        // Unknown Time Handling
+        const timeCheckbox = document.getElementById('time-unknown');
+        const timeInput = document.getElementById('birth-time');
+        timeCheckbox.addEventListener('change', (e) => {
+            if (e.target.checked) {
+                timeInput.disabled = true;
+                timeInput.style.opacity = '0.3';
+            } else {
+                timeInput.disabled = false;
+                timeInput.style.opacity = '1';
+            }
+        });
+    </script>
+</body></html>

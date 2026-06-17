@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saju: Your Cosmic Blueprint</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #121414;
+            color: #e3e2e2;
+            -webkit-font-smoothing: antialiased;
+            font-family: 'Google Sans Flex', sans-serif;
+        }
+        .glass-card {
+            background: rgba(22, 29, 61, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(145, 144, 151, 0.1);
+        }
+        .element-glow-gold {
+            box-shadow: 0 0 40px rgba(233, 195, 73, 0.1);
+        }
+        .hanja-text {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+        .metal-grain {
+            background-image: url("https://www.transparenttextures.com/patterns/brushed-alum.png");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#478787",
+                        "background": "#121414",
+                        "on-primary-container": "#777c97",
+                        "tertiary-container": "#001515",
+                        "primary": "#c1c5e3",
+                        "on-tertiary": "#003737",
+                        "surface-container-low": "#1a1c1c",
+                        "on-background": "#e3e2e2",
+                        "surface-container": "#1e2020",
+                        "on-primary": "#2a2f47",
+                        "on-surface": "#e3e2e2",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#41455e",
+                        "surface": "#121414",
+                        "secondary": "#e9c349",
+                        "outline": "#919097",
+                        "inverse-primary": "#585d77",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#91d2d1",
+                        "inverse-surface": "#e3e2e2",
+                        "on-surface-variant": "#c7c5ce",
+                        "on-secondary-container": "#342800",
+                        "tertiary-fixed": "#adeeee",
+                        "primary-fixed-dim": "#c1c5e3",
+                        "surface-tint": "#c1c5e3",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-container-high": "#292a2a",
+                        "surface-variant": "#333535",
+                        "on-error": "#690005",
+                        "primary-fixed": "#dde1ff",
+                        "on-primary-fixed": "#151a31",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-dim": "#121414",
+                        "tertiary": "#91d2d1",
+                        "surface-bright": "#38393a",
+                        "secondary-container": "#af8d11",
+                        "error": "#ffb4ab",
+                        "primary-container": "#0b1026",
+                        "outline-variant": "#46464d",
+                        "surface-container-lowest": "#0d0e0f",
+                        "on-secondary-fixed": "#241a00",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-tertiary-fixed": "#002020",
+                        "on-secondary": "#3c2f00",
+                        "surface-container-highest": "#333535",
+                        "on-tertiary-fixed-variant": "#004f50"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "margin-desktop": "64px",
+                        "stack-md": "24px",
+                        "gutter": "24px",
+                        "stack-sm": "12px",
+                        "base": "8px",
+                        "container-max": "1200px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Google Sans Flex"],
+                        "body-md": ["Google Sans Flex"],
+                        "headline-lg": ["Google Sans Flex"],
+                        "headline-lg-mobile": ["Google Sans Flex"],
+                        "label-sm": ["Google Sans Flex"],
+                        "display-lg": ["Google Sans Flex"],
+                        "title-md": ["Google Sans Flex"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-secondary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-outline-variant/10">
+<button class="text-primary transition-all active:opacity-80 active:scale-95">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-secondary dark:text-secondary font-bold">CELESTIAL ARCHITECT</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline/20">
+<img alt="User" class="w-full h-full object-cover" data-alt="A professional and sleek close-up portrait of a person with calm, intelligent eyes, set against a dark, minimalist background. The lighting is dramatic and low-key, highlighting the facial features with a soft silver glow. The overall aesthetic is high-end, contemporary, and deeply intellectual, matching a sophisticated celestial theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBLnVZLb8P3tmzjq1l3BdBof5E8Tr-e_1v9k7y5K5ml68OzopswcA1_KiJbSXFTPS5dXy6W3Nnf671ru1jQc9RBo3CSb1MTFdESRVRTgfn1fNB5FjGUuJzZIKK06E_uJPfk-18HHRNZYHbMpP6meBtAND3NNXPINCefgAgiHHw86IgxpAuWIddEuzH5S_1OTWfeMc3RIJ1meeQdBBF0UlvWsUbQAPxdZQqbbFh3cD97KiwDnMrjWJ-b0XO6Gq3LXyaaf8INSc6UuCI"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto min-h-screen relative overflow-hidden">
+<!-- Background Aura Glow -->
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-secondary/10 blur-[120px] pointer-events-none z-0"></div>
+<!-- Header Section -->
+<section class="relative z-10 mb-stack-lg text-center">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-surface mb-base font-bold">Your Celestial Map</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto opacity-80">The universe aligned in this unique pattern at your birth.</p>
+</section>
+<!-- Summary Banner -->
+<section class="relative z-10 mb-stack-lg">
+<div class="glass-card p-stack-md rounded-xl flex flex-col md:flex-row items-center gap-stack-md element-glow-gold">
+<div class="flex-shrink-0 w-16 h-16 rounded-full bg-secondary/10 border border-secondary/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-secondary mb-1">Divine Essence</h2>
+<p class="font-body-lg text-body-lg">Your ruling element is <span class="text-secondary font-bold">Gold</span>. You are naturally resilient and structured, possessing a refined clarity that guides your path through the celestial ether.</p>
+</div>
+</div>
+</section>
+<!-- The Four Pillars Grid -->
+<section class="relative z-10 mb-stack-lg">
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-stack-sm text-center">The Four Pillars of Destiny</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Year Pillar -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group hover:bg-surface-container transition-all">
+<div class="metal-grain absolute inset-0"></div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-sm text-label-sm text-outline mb-4 uppercase">Year</span>
+<div class="flex gap-4 mb-4">
+<div class="hanja-text text-4xl text-primary-fixed-dim font-bold">庚</div>
+<div class="hanja-text text-4xl text-secondary font-bold">辰</div>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Metal Dragon</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant/60 mt-2">Ancestral Root</p>
+</div>
+</div>
+<!-- Month Pillar -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group hover:bg-surface-container transition-all border-t-2 border-t-tertiary/30">
+<div class="metal-grain absolute inset-0"></div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-sm text-label-sm text-outline mb-4 uppercase">Month</span>
+<div class="flex gap-4 mb-4">
+<div class="hanja-text text-4xl text-on-tertiary-container font-bold">甲</div>
+<div class="hanja-text text-4xl text-tertiary-fixed-dim font-bold">寅</div>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Wood Tiger</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant/60 mt-2">Social Horizon</p>
+</div>
+</div>
+<!-- Day Pillar (Master Element) -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group hover:bg-surface-container transition-all border-2 border-secondary/40 scale-105 shadow-2xl z-20">
+<div class="metal-grain absolute inset-0"></div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-sm text-label-sm text-secondary mb-4 uppercase">Day (You)</span>
+<div class="flex gap-4 mb-4">
+<div class="hanja-text text-4xl text-secondary-fixed font-bold">庚</div>
+<div class="hanja-text text-4xl text-on-surface font-bold">申</div>
+</div>
+<p class="font-title-md text-title-md text-on-surface font-bold">Metal Monkey</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant/60 mt-2">Core Essence</p>
+</div>
+</div>
+<!-- Hour Pillar -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group hover:bg-surface-container transition-all border-t-2 border-t-error/30">
+<div class="metal-grain absolute inset-0"></div>
+<div class="flex flex-col items-center text-center">
+<span class="font-label-sm text-label-sm text-outline mb-4 uppercase">Hour</span>
+<div class="flex gap-4 mb-4">
+<div class="hanja-text text-4xl text-error font-bold">丙</div>
+<div class="hanja-text text-4xl text-error/80 font-bold">午</div>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Fire Horse</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant/60 mt-2">Final Fruition</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Five Elements Balance & Chart -->
+<section class="relative z-10 grid md:grid-cols-2 gap-gutter">
+<!-- Visual Chart -->
+<div class="glass-card rounded-xl p-stack-md flex flex-col">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md">Five Elements Balance</h3>
+<div class="flex-grow flex items-center justify-center py-stack-md">
+<!-- Custom SVG Radar/Polygon Chart -->
+<div class="relative w-64 h-64">
+<svg class="w-full h-full" viewbox="0 0 200 200">
+<!-- Background Circles -->
+<circle cx="100" cy="100" fill="none" r="80" stroke="#46464d" stroke-dasharray="4 2" stroke-width="0.5"></circle>
+<circle cx="100" cy="100" fill="none" r="60" stroke="#46464d" stroke-dasharray="4 2" stroke-width="0.5"></circle>
+<circle cx="100" cy="100" fill="none" r="40" stroke="#46464d" stroke-dasharray="4 2" stroke-width="0.5"></circle>
+<!-- Spokes -->
+<line stroke="#46464d" stroke-width="0.5" x1="100" x2="100" y1="100" y2="20"></line>
+<line stroke="#46464d" stroke-width="0.5" x1="100" x2="176" y1="100" y2="75"></line>
+<line stroke="#46464d" stroke-width="0.5" x1="100" x2="147" y1="100" y2="165"></line>
+<line stroke="#46464d" stroke-width="0.5" x1="100" x2="53" y1="100" y2="165"></line>
+<line stroke="#46464d" stroke-width="0.5" x1="100" x2="24" y1="100" y2="75"></line>
+<!-- Data Polygon -->
+<polygon fill="rgba(233, 195, 73, 0.2)" points="100,30 170,80 140,150 60,160 40,85" stroke="#e9c349" stroke-width="2"></polygon>
+<!-- Nodes -->
+<circle cx="100" cy="30" fill="#e9c349" r="3"></circle>
+<circle cx="170" cy="80" fill="#e9c349" r="3"></circle>
+<circle cx="140" cy="150" fill="#e9c349" r="3"></circle>
+<circle cx="60" cy="160" fill="#e9c349" r="3"></circle>
+<circle cx="40" cy="85" fill="#e9c349" r="3"></circle>
+</svg>
+<!-- Labels -->
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-secondary font-bold">METAL</div>
+<div class="absolute top-1/4 -right-12 font-label-sm text-label-sm text-tertiary font-bold">WATER</div>
+<div class="absolute bottom-4 -right-8 font-label-sm text-label-sm text-on-tertiary-container font-bold">WOOD</div>
+<div class="absolute bottom-4 -left-8 font-label-sm text-label-sm text-error font-bold">FIRE</div>
+<div class="absolute top-1/4 -left-12 font-label-sm text-label-sm text-on-secondary-container bg-secondary/20 px-1 font-bold">EARTH</div>
+</div>
+</div>
+</div>
+<!-- Distribution Bars -->
+<div class="glass-card rounded-xl p-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md">Elemental Distribution</h3>
+<div class="space-y-stack-sm">
+<!-- Metal -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-bold">Metal (Gold)</span>
+<span class="font-bold">42%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[42%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Wood -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-tertiary font-bold">Wood</span>
+<span class="font-bold">28%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[28%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Fire -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-error font-bold">Fire</span>
+<span class="font-bold">15%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-error w-[15%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Earth -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-secondary-container font-bold">Earth</span>
+<span class="font-bold">10%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-on-secondary-container w-[10%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Water -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-primary font-bold">Water</span>
+<span class="font-bold">5%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[5%] transition-all duration-1000"></div>
+</div>
+</div>
+</div>
+<div class="mt-stack-md pt-stack-md border-t border-outline-variant/10 text-center">
+<button class="bg-secondary text-on-secondary-container px-stack-md py-base rounded-full font-label-sm text-label-sm font-bold uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all">
+                        Detailed Analysis
+                    </button>
+</div>
+</div>
+</section>
+<!-- Decorative Pattern -->
+<div class="mt-stack-lg flex justify-center opacity-20">
+<svg class="text-outline" height="40" viewbox="0 0 200 40" width="200">
+<path d="M0 20 Q 25 0, 50 20 T 100 20 T 150 20 T 200 20" fill="none" stroke="currentColor" stroke-width="1"></path>
+<path d="M0 30 Q 25 10, 50 30 T 100 30 T 150 30 T 200 30" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</svg>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-6 pt-2 bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-md border-t border-outline-variant/10">
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80 transition-colors">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary dark:text-secondary font-bold scale-110 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<span class="font-label-sm text-label-sm">Chart</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80 transition-colors">
+<span class="material-symbols-outlined mb-1">menu_book</span>
+<span class="font-label-sm text-label-sm">Insights</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-secondary/80 transition-colors">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</div>
+</nav>
+<script>
+        // Micro-interaction: Elements floating effect
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.absolute.top-1\/4.left-1\/2');
+            if (glow) {
+                const x = (e.clientX / window.innerWidth - 0.5) * 40;
+                const y = (e.clientY / window.innerHeight - 0.5) * 40;
+                glow.style.transform = `translate(calc(-50% + ${x}px), ${y}px)`;
+            }
+        });
+
+        // Initialize Pillar animations
+        const pillars = document.querySelectorAll('.glass-card');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    }, index * 100);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        pillars.forEach(p => {
+            p.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700');
+            observer.observe(p);
+        });
+    </script>
+</body></html>
